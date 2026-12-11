@@ -1,0 +1,90 @@
+[
+  {
+    "text": "Dikkat! Önünüzde bir bisiklet var.",
+    "audio": "/audio/cumle-1.mp3",
+    "words": [
+      {
+        "text": "Dikkat",
+        "start": 0.1,
+        "end": 0.55
+      },
+      {
+        "text": "Önünüzde",
+        "start": 1.587,
+        "end": 2.112
+      },
+      {
+        "text": "bir",
+        "start": 2.112,
+        "end": 2.288
+      },
+      {
+        "text": "bisiklet",
+        "start": 2.288,
+        "end": 2.788
+      },
+      {
+        "text": "var",
+        "start": 2.788,
+        "end": 3.05
+      }
+    ]
+  },
+  {
+    "text": "Sağ tarafınızda bir kapı var.",
+    "audio": "/audio/cumle-2.mp3",
+    "words": [
+      {
+        "text": "Sağ",
+        "start": 0.1,
+        "end": 0.312
+      },
+      {
+        "text": "tarafınızda",
+        "start": 0.388,
+        "end": 1.038
+      },
+      {
+        "text": "bir",
+        "start": 1.038,
+        "end": 1.175
+      },
+      {
+        "text": "kapı",
+        "start": 1.175,
+        "end": 1.438
+      },
+      {
+        "text": "var",
+        "start": 1.438,
+        "end": 1.688
+      }
+    ]
+  },
+  {
+    "text": "Solunuzdaki kişi önünüze geçti.",
+    "audio": "/audio/cumle-3.mp3",
+    "words": [
+      {
+        "text": "Solunuzdaki",
+        "start": 0.1,
+        "end": 0.762
+      },
+      {
+        "text": "kişi",
+        "start": 0.775,
+        "end": 1.062
+      },
+      {
+        "text": "önünüze",
+        "start": 1.062,
+        "end": 1.525
+      },
+      {
+        "text": "geçti",
+        "start": 1.525,
+        "end": 2.0
+      }
+    ]
+  }
+]
