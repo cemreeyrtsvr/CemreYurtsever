@@ -30,12 +30,12 @@ export default function App() {
                 </a>
               </li>
               <li>
-                <a className="button" href={LINKS.linkedin}>
+                <a className="button primary" href={LINKS.linkedin}>
                   {t.links.linkedin}
                 </a>
               </li>
               <li>
-                <a className="button" href={`mailto:${LINKS.email}`}>
+                <a className="button primary" href={`mailto:${LINKS.email}`}>
                   {t.links.email}
                 </a>
               </li>
