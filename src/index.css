@@ -533,7 +533,7 @@ main > section.intro::after {
   transition: opacity 0.2s;
 }
 
-.says ul:has(.is-speaking) li:not(.is-speaking) {
+.says ul.is-playing li:not(.is-speaking) {
   opacity: 0.35;
 }
 
@@ -549,6 +549,38 @@ main > section.intro::after {
   color: var(--bg);
   padding: 0 0.15em;
   border-radius: 3px;
+}
+
+/* okunan kelimenin üstünde kayan altın kutu */
+.sentence.is-reading {
+  position: relative;
+}
+
+.sentence.is-reading > span:not(.word-box) {
+  position: relative;
+  z-index: 1;
+}
+
+.word-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  background: var(--gold);
+  border-radius: 3px;
+  box-shadow: -0.12em 0 0 var(--gold), 0.12em 0 0 var(--gold);
+  transition:
+    transform 0.16s ease-out,
+    width 0.16s ease-out,
+    opacity 0.15s;
+}
+
+.word {
+  transition: color 0.12s;
+}
+
+.word.is-current {
+  color: var(--bg);
 }
 
 .translation {
@@ -772,7 +804,9 @@ main > section.intro::after {
     scroll-behavior: auto;
   }
 
-  .says li {
+  .says li,
+  .word-box,
+  .word {
     transition: none;
   }
 }
