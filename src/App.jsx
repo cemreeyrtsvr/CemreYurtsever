@@ -42,7 +42,7 @@ export default function App() {
             </ul>
           </div>
           <div className="intro-art">
-            <Pyramid />
+            <Pyramid detectLabel={t.intro.detect} siriusNote={t.intro.sirius} />
           </div>
         </section>
         <Featured />

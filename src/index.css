@@ -411,6 +411,56 @@ main > section.intro::after {
   fill: #a8873c;
 }
 
+/* yıldızlar ve Sirius */
+.pyramid .star {
+  fill: var(--text);
+  opacity: 0.55;
+}
+
+.pyramid .sirius-hit {
+  fill: transparent;
+  pointer-events: all;
+  cursor: help;
+}
+
+.pyramid .sirius-core {
+  fill: #e6edff;
+}
+
+.pyramid .sirius-glint {
+  stroke: #e6edff;
+  stroke-width: 0.8;
+  stroke-linecap: round;
+  opacity: 0.5;
+}
+
+/* nesne tespiti */
+.pyramid .scan,
+.pyramid .detect {
+  opacity: 0;
+}
+
+.pyramid .scan path {
+  stroke: var(--violet);
+  stroke-width: 1.25;
+}
+
+.pyramid .detect-box {
+  fill: none;
+  stroke: var(--violet-soft);
+  stroke-width: 1.5;
+}
+
+.pyramid .detect-tag {
+  fill: var(--violet-strong);
+}
+
+.pyramid .detect-text {
+  font-family: var(--mono);
+  font-size: 13px;
+  fill: #fff;
+}
+
 /* tek açılış hareketi: çizgiler bir kez çizilir */
 @media (prefers-reduced-motion: no-preference) {
   .pyramid .draw {
@@ -422,6 +472,92 @@ main > section.intro::after {
   .pyramid .cap {
     opacity: 0;
     animation: appear 0.6s ease-out 1.5s forwards;
+  }
+
+  .pyramid .star {
+    animation: twinkle var(--t, 4s) ease-in-out var(--d, 0s) infinite alternate;
+  }
+
+  .pyramid .sirius-glint {
+    animation: glint 5s ease-in-out infinite alternate;
+  }
+
+  /* 12 saniyelik döngü: tarama, kutu, bekleme, sönme */
+  .pyramid .scan {
+    animation: scan 12s linear 2.4s infinite;
+  }
+
+  .pyramid .detect {
+    animation: detect 12s ease-out 2.4s infinite;
+  }
+
+  .pyramid .detect-box {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: detect-draw 12s ease-out 2.4s infinite;
+  }
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 0.85;
+  }
+}
+
+@keyframes glint {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 0.75;
+  }
+}
+
+@keyframes scan {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  2% {
+    opacity: 1;
+  }
+  14% {
+    opacity: 1;
+    transform: translateY(370px);
+  }
+  17%,
+  100% {
+    opacity: 0;
+    transform: translateY(370px);
+  }
+}
+
+@keyframes detect {
+  0%,
+  14% {
+    opacity: 0;
+  }
+  16%,
+  70% {
+    opacity: 1;
+  }
+  76%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes detect-draw {
+  0%,
+  14% {
+    stroke-dashoffset: 1;
+  }
+  22%,
+  100% {
+    stroke-dashoffset: 0;
   }
 }
 

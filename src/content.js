@@ -25,6 +25,8 @@ export const content = {
     intro: {
       name: "Cemre Yurtsever",
       role: "Yazılım Mühendisliği Öğrencisi",
+      detect: "piramit 0.97",
+      sirius: "Sirius. Eski Mısır’da şafakta yeniden görünmesi Nil taşkınının ve yeni yılın habercisiydi.",
       text: [
         "C# ile masaüstü uygulamalar yazarak başladım: soket tabanlı bir sohbet programı, konuşma tanıma, yüz tespiti.",
         "Şimdi Python ile görüntü işleme ve yapay zekâ üzerinde çalışıyorum. Son projem, görme engelliler için kamerayla çalışan bir sesli asistan.",
@@ -124,6 +126,8 @@ export const content = {
     intro: {
       name: "Cemre Yurtsever",
       role: "Software Engineering Student",
+      detect: "pyramid 0.97",
+      sirius: "Sirius. In ancient Egypt, its return to the dawn sky heralded the Nile flood and the new year.",
       text: [
         "I started out writing C# desktop apps: a socket-based chat program, speech recognition, face detection.",
         "These days I work on computer vision and AI with Python. My latest project is a camera-based voice assistant for people with visual impairments.",
