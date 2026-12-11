@@ -24,7 +24,7 @@ export const content = {
     nav: { projects: "Projeler", contact: "İletişim", language: "Dil" },
     intro: {
       name: "Cemre Yurtsever",
-      role: "Yazılım mühendisliği öğrencisi",
+      role: "Yazılım Mühendisliği Öğrencisi",
       text: [
         "C# ile masaüstü uygulamalar yazarak başladım: soket tabanlı bir sohbet programı, konuşma tanıma, yüz tespiti.",
         "Şimdi Python ile görüntü işleme ve yapay zekâ üzerinde çalışıyorum. Son projem, görme engelliler için kamerayla çalışan bir sesli asistan.",
@@ -123,7 +123,7 @@ export const content = {
     nav: { projects: "Projects", contact: "Contact", language: "Language" },
     intro: {
       name: "Cemre Yurtsever",
-      role: "Software engineering student",
+      role: "Software Engineering Student",
       text: [
         "I started out writing C# desktop apps: a socket-based chat program, speech recognition, face detection.",
         "These days I work on computer vision and AI with Python. My latest project is a camera-based voice assistant for people with visual impairments.",
